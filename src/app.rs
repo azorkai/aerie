@@ -379,6 +379,7 @@ enum Event {
         compose: u64,
         result: Result<(Prepared, egui::ColorImage), String>,
     },
+    #[cfg_attr(target_os = "macos", allow(dead_code))]
     Picked(Vec<PathBuf>),
     SignedIn(Result<Arc<AtpClient>, SignInError>),
 }
