@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=aerie
+GenericName=Bluesky client
+Comment=A lightweight native Bluesky desktop client
+Exec=aerie
+Icon=aerie
+Terminal=false
+Categories=Network;InstantMessaging;
+StartupWMClass=aerie
