@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/art/banner.png" width="800" alt="aerie, a lightweight native Bluesky desktop client in Rust: the Discover feed with a post and its image, in a dark window over a blurred Bluesky sky">
+</p>
+
 # aerie
 
 A lightweight native Bluesky desktop client written in Rust: an Electron-free, WebView-free app for Windows, macOS and Linux that reads and writes the AT Protocol directly. One small executable, no bundled browser, a few threads and a few megabytes of heap instead of a whole Chromium.
